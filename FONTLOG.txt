@@ -1,0 +1,22 @@
+Kollam by Dilip Pitla
+
+2.200
+Added explicit linear weight mappings in both variable fonts.
+Checked all flagged contours and the 17 subset warnings per character.
+Prepared source, proof and review material for submission.
+
+2.100
+Refined diamond counters and joins in both upright and italic masters.
+Adjusted pair spacing and accent placement, including adjacent macrons.
+Removed redundant static edges and unused construction glyphs.
+Added collision, diamond and full web font tests.
+
+2.000
+Added Google Fonts Latin Core coverage and auxiliary Latin characters.
+Created compatible UFO masters for upright and italic variable fonts.
+Extended kerning to accented characters and added mark positioning.
+Added the 400 to 700 weight axis and tabular numerals across weights.
+Released the family under the SIL Open Font License 1.1.
+
+1.000
+Initial private Latin display family with four weights and matching italics.

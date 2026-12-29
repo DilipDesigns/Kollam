@@ -1,0 +1,3 @@
+377 encoded characters per cut. All 319 GF Latin Core characters present.
+8 static styles and 22 variable locations checked. Reopened 10 WOFF2 fonts.
+510 text comparisons passed using NFC and NFD. Checked kerning, marks and tabular digits.

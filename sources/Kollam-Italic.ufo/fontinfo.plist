@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>ascender</key>
+    <integer>2100</integer>
+    <key>capHeight</key>
+    <integer>1434</integer>
+    <key>copyright</key>
+    <string>Copyright 2026 The Kollam Project Authors (https://kollam-font.reflectivecreek512.chatgpt.site)</string>
+    <key>descender</key>
+    <integer>-580</integer>
+    <key>familyName</key>
+    <string>Kollam</string>
+    <key>italicAngle</key>
+    <integer>-6</integer>
+    <key>openTypeHheaAscender</key>
+    <integer>2100</integer>
+    <key>openTypeHheaCaretSlopeRise</key>
+    <integer>1000</integer>
+    <key>openTypeHheaCaretSlopeRun</key>
+    <integer>105</integer>
+    <key>openTypeHheaDescender</key>
+    <integer>-580</integer>
+    <key>openTypeHheaLineGap</key>
+    <integer>0</integer>
+    <key>openTypeNameDescription</key>
+    <string>Kollam is a handwritten Latin display typeface with hollow diamond terminals and rounded bowls.</string>
+    <key>openTypeNameDesigner</key>
+    <string>Dilip Pitla</string>
+    <key>openTypeNameLicense</key>
+    <string>This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org</string>
+    <key>openTypeNameLicenseURL</key>
+    <string>https://openfontlicense.org</string>
+    <key>openTypeNameManufacturer</key>
+    <string>Dilip Pitla</string>
+    <key>openTypeOS2Selection</key>
+    <array>
+      <integer>7</integer>
+      <integer>8</integer>
+    </array>
+    <key>openTypeOS2Type</key>
+    <array/>
+    <key>openTypeOS2TypoAscender</key>
+    <integer>2100</integer>
+    <key>openTypeOS2TypoDescender</key>
+    <integer>-580</integer>
+    <key>openTypeOS2TypoLineGap</key>
+    <integer>0</integer>
+    <key>openTypeOS2VendorID</key>
+    <string>NONE</string>
+    <key>openTypeOS2WeightClass</key>
+    <integer>400</integer>
+    <key>openTypeOS2WinAscent</key>
+    <integer>2140</integer>
+    <key>openTypeOS2WinDescent</key>
+    <integer>580</integer>
+    <key>postscriptUnderlinePosition</key>
+    <integer>-520</integer>
+    <key>postscriptUnderlineThickness</key>
+    <integer>75</integer>
+    <key>styleMapFamilyName</key>
+    <string>Kollam</string>
+    <key>styleMapStyleName</key>
+    <string>italic</string>
+    <key>styleName</key>
+    <string>Italic</string>
+    <key>unitsPerEm</key>
+    <integer>2048</integer>
+    <key>versionMajor</key>
+    <integer>2</integer>
+    <key>versionMinor</key>
+    <integer>200</integer>
+    <key>xHeight</key>
+    <integer>947</integer>
+  </dict>
+</plist>

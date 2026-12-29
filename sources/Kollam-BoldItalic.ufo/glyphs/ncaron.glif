@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ncaron" format="2">
+  <advance width="1139"/>
+  <unicode hex="0148"/>
+  <anchor x="734" y="1563" name="top"/>
+  <anchor x="556" y="-128" name="bottom"/>
+  <outline>
+    <component base="n"/>
+    <component base="uni030C" xOffset="700" yOffset="1243"/>
+  </outline>
+</glyph>

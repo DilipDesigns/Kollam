@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ibreve" format="2">
+  <advance width="614"/>
+  <unicode hex="012D"/>
+  <anchor x="456" y="1414" name="top"/>
+  <anchor x="179" y="-128" name="bottom"/>
+  <outline>
+    <component base="dotlessi" xOffset="115"/>
+    <component base="uni0306" xOffset="422" yOffset="1094"/>
+  </outline>
+</glyph>

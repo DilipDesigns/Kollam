@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<designspace format="5.0">
+  <axes>
+    <axis tag="wght" name="Weight" minimum="400" maximum="700" default="400"/>
+  </axes>
+  <sources>
+    <source filename="Kollam-Italic.ufo" name="Kollam-Italic" familyname="Kollam" stylename="Italic">
+      <lib copy="1"/>
+      <features copy="1"/>
+      <info copy="1"/>
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </source>
+    <source filename="Kollam-BoldItalic.ufo" name="Kollam-BoldItalic" familyname="Kollam" stylename="Bold Italic">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+      </location>
+    </source>
+  </sources>
+  <instances>
+    <instance name="Kollam Italic" familyname="Kollam" stylename="Italic" postscriptfontname="Kollam-Italic">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </instance>
+    <instance name="Kollam Medium Italic" familyname="Kollam" stylename="Medium Italic" postscriptfontname="Kollam-MediumItalic">
+      <location>
+        <dimension name="Weight" xvalue="500"/>
+      </location>
+    </instance>
+    <instance name="Kollam SemiBold Italic" familyname="Kollam" stylename="SemiBold Italic" postscriptfontname="Kollam-SemiBoldItalic">
+      <location>
+        <dimension name="Weight" xvalue="600"/>
+      </location>
+    </instance>
+    <instance name="Kollam Bold Italic" familyname="Kollam" stylename="Bold Italic" postscriptfontname="Kollam-BoldItalic">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+      </location>
+    </instance>
+  </instances>
+</designspace>

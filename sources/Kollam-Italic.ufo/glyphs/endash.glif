@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="endash" format="2">
+  <advance width="947"/>
+  <unicode hex="2013"/>
+  <outline>
+    <contour>
+      <point x="163" y="518" type="line" smooth="yes"/>
+      <point x="150" y="518"/>
+      <point x="140" y="509" type="qcurve" smooth="yes"/>
+      <point x="129" y="500"/>
+      <point x="128" y="486" type="qcurve" smooth="yes"/>
+      <point x="127" y="473"/>
+      <point x="135" y="464" type="qcurve"/>
+      <point x="143" y="454"/>
+      <point x="157" y="454" type="qcurve" smooth="yes"/>
+      <point x="886" y="454" type="line" smooth="yes"/>
+      <point x="899" y="454"/>
+      <point x="910" y="464" type="qcurve" smooth="yes"/>
+      <point x="920" y="473"/>
+      <point x="922" y="486" type="qcurve"/>
+      <point x="923" y="500"/>
+      <point x="915" y="509" type="qcurve"/>
+      <point x="906" y="518"/>
+      <point x="893" y="518" type="qcurve" smooth="yes"/>
+    </contour>
+  </outline>
+</glyph>

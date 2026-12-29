@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="commaabove.alt" format="2">
+  <anchor x="0" y="0" name="_top"/>
+  <anchor x="0" y="417" name="top"/>
+  <outline>
+    <contour>
+      <point x="-122" y="9" type="qcurve" smooth="yes"/>
+      <point x="-121" y="-18"/>
+      <point x="-101" y="-35" type="qcurve" smooth="yes"/>
+      <point x="-81" y="-53"/>
+      <point x="-54" y="-52" type="qcurve" smooth="yes"/>
+      <point x="-27" y="-50"/>
+      <point x="-9" y="-30" type="qcurve" smooth="yes"/>
+      <point x="8" y="-10"/>
+      <point x="7" y="16" type="qcurve" smooth="yes"/>
+      <point x="6" y="36"/>
+      <point x="10" y="56" type="qcurve" smooth="yes"/>
+      <point x="15" y="77"/>
+      <point x="26" y="99" type="qcurve" smooth="yes"/>
+      <point x="37" y="121"/>
+      <point x="56" y="146" type="qcurve" smooth="yes"/>
+      <point x="75" y="170"/>
+      <point x="102" y="196" type="qcurve" smooth="yes"/>
+      <point x="121" y="215"/>
+      <point x="122" y="241" type="qcurve" smooth="yes"/>
+      <point x="123" y="268"/>
+      <point x="105" y="288" type="qcurve"/>
+      <point x="86" y="307"/>
+      <point x="59" y="308" type="qcurve" smooth="yes"/>
+      <point x="33" y="309"/>
+      <point x="13" y="290" type="qcurve" smooth="yes"/>
+      <point x="-20" y="258"/>
+      <point x="-46" y="225" type="qcurve" smooth="yes"/>
+      <point x="-72" y="192"/>
+      <point x="-90" y="157" type="qcurve" smooth="yes"/>
+      <point x="-108" y="122"/>
+      <point x="-116" y="84" type="qcurve" smooth="yes"/>
+      <point x="-124" y="47"/>
+    </contour>
+  </outline>
+</glyph>

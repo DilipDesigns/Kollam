@@ -1,0 +1,10 @@
+Kollam-Bold.woff2 all 17 flagged characters present, rendered 5 samples at 16, 24, 32, 48 and 96 px
+Kollam-BoldItalic.woff2 all 17 flagged characters present, rendered 5 samples at 16, 24, 32, 48 and 96 px
+Kollam-Italic.woff2 all 17 flagged characters present, rendered 5 samples at 16, 24, 32, 48 and 96 px
+Kollam-Italic[wght].woff2 all 17 flagged characters present, rendered 5 samples at 16, 24, 32, 48 and 96 px
+Kollam-Medium.woff2 all 17 flagged characters present, rendered 5 samples at 16, 24, 32, 48 and 96 px
+Kollam-MediumItalic.woff2 all 17 flagged characters present, rendered 5 samples at 16, 24, 32, 48 and 96 px
+Kollam-Regular.woff2 all 17 flagged characters present, rendered 5 samples at 16, 24, 32, 48 and 96 px
+Kollam-SemiBold.woff2 all 17 flagged characters present, rendered 5 samples at 16, 24, 32, 48 and 96 px
+Kollam-SemiBoldItalic.woff2 all 17 flagged characters present, rendered 5 samples at 16, 24, 32, 48 and 96 px
+Kollam[wght].woff2 all 17 flagged characters present, rendered 5 samples at 16, 24, 32, 48 and 96 px

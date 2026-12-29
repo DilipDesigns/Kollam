@@ -1,0 +1,9 @@
+languagesystem DFLT dflt;
+languagesystem latn dflt;
+
+@UpperMarks = [gravecomb acutecomb uni0302 tildecomb uni0304 uni0306 uni0307 uni0308 uni030A uni030B uni030C];
+feature ccmp {
+  sub i' @UpperMarks by dotlessi;
+  sub j' @UpperMarks by uni0237;
+  sub iogonek' @UpperMarks by iogonek.dotless;
+} ccmp;
